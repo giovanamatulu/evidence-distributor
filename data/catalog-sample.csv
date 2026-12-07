@@ -1,0 +1,15 @@
+DocumentID,Title,Framework,Description
+CIS-D01,Information Security Policy,CIS,Approved enterprise information security policy
+CIS-D02,Asset Management Procedure,CIS,Procedure for maintaining hardware and software inventories
+CIS-D03,Access Control Policy,CIS,Account lifecycle and access granting/revoking rules
+CIS-D04,Vulnerability Management Procedure,CIS,Vulnerability scanning and remediation process
+CIS-D05,Logging and Monitoring Standard,CIS,Audit log management standard
+CIS-D06,Backup and Recovery Procedure,CIS,Data backup and recovery process
+CIS-D07,Incident Response Plan,CIS,Incident handling roles and process
+CIS-D08,Third-Party Risk Policy,CIS,Service provider inventory and assessment
+NIST-D01,Information Security Policy,NIST CSF,Approved enterprise information security policy
+NIST-D02,Asset Management Procedure,NIST CSF,Procedure for maintaining hardware and software inventories
+NIST-D03,Access Control Policy,NIST CSF,Identity and access permission management
+NIST-D04,Backup and Recovery Procedure,NIST CSF,Backup creation and protection
+NIST-D05,Incident Response Plan,NIST CSF,Incident response and recovery plan
+NIST-D06,Supplier Risk Management Policy,NIST CSF,Supply chain risk management

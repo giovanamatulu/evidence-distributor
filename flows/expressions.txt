@@ -1,0 +1,40 @@
+# Copy-paste expressions for the flow (Power Automate expression editor).
+# Replace the action names if you rename them.
+# When typing into the Expression tab, paste only what is inside @{ ... } (or after the leading @).
+# When pasting into a text field (Filter Query, Folder Path), paste the whole line.
+
+# --- Trigger condition (Trigger > Settings > Trigger conditions) ---
+@equals(triggerOutputs()?['body/Status/Value'], 'Submitted')
+
+# --- Excel "List rows present in a table" > Filter Query ---
+DocumentID eq '@{replace(triggerOutputs()?['body/DocumentID'], '''', '''''')}'
+
+# --- Compose_Cycle ---
+@{trim(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(string(coalesce(triggerOutputs()?['body/AuditCycle'],'NoCycle')),'"','-'),'*','-'),':','-'),'<','-'),'>','-'),'?','-'),'/','-'),'\','-'),'|','-'),'#','-'),'%','-'))}
+
+# --- Compose_Timestamp ---
+@{formatDateTime(utcNow(), 'yyyyMMdd-HHmmss')}
+
+# --- Compose_Framework (inside Apply_to_each_row) ---
+@{trim(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(string(items('Apply_to_each_row')?['Framework']),'"','-'),'*','-'),':','-'),'<','-'),'>','-'),'?','-'),'/','-'),'\','-'),'|','-'),'#','-'),'%','-'))}
+
+# --- Compose_Item (inside Apply_to_each_row) ---
+@{trim(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(string(items('Apply_to_each_row')?['Item']),'"','-'),'*','-'),':','-'),'<','-'),'>','-'),'?','-'),'/','-'),'\','-'),'|','-'),'#','-'),'%','-'))}
+
+# --- Compose_FolderPath ---
+@{concat(outputs('Compose_Framework'), '/', outputs('Compose_Item'))}
+
+# --- Compose_FileName ---
+@{concat(outputs('Compose_Cycle'), '_', triggerOutputs()?['body/DocumentID'], '_', outputs('Compose_Timestamp'), '_', items('Apply_to_each_attachment')?['DisplayName'])}
+
+# --- Create file > Folder Path ---
+/AuditEvidence/@{outputs('Compose_FolderPath')}
+
+# --- Condition_Item_not_empty (expression mode) ---
+@not(empty(trim(string(items('Apply_to_each_row')?['Item']))))
+
+# --- DistributionLog > FlowRunId ---
+@{workflow()['run']['name']}
+
+# --- Run link for ProcessingLog ---
+https://make.powerautomate.com/environments/@{workflow()['tags']['environmentName']}/flows/@{workflow()['name']}/runs/@{workflow()['run']['name']}

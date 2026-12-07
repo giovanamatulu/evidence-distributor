@@ -1,0 +1,28 @@
+DocumentID,Framework,Item,ItemDescription
+CIS-D01,CIS,3.1,Establish and Maintain a Data Management Process
+CIS-D01,CIS,4.1,Establish and Maintain a Secure Configuration Process
+CIS-D01,CIS,14.1,Establish and Maintain a Security Awareness Program
+CIS-D02,CIS,1.1,Establish and Maintain Detailed Enterprise Asset Inventory
+CIS-D02,CIS,2.1,Establish and Maintain a Software Inventory
+CIS-D02,CIS,5.1,Establish and Maintain an Inventory of Accounts
+CIS-D03,CIS,5.1,Establish and Maintain an Inventory of Accounts
+CIS-D03,CIS,6.1,Establish an Access Granting Process
+CIS-D03,CIS,6.2,Establish an Access Revoking Process
+CIS-D04,CIS,7.1,Establish and Maintain a Vulnerability Management Process
+CIS-D05,CIS,8.1,Establish and Maintain an Audit Log Management Process
+CIS-D06,CIS,11.1,Establish and Maintain a Data Recovery Process
+CIS-D07,CIS,17.1,Designate Personnel to Manage Incident Handling
+CIS-D07,CIS,17.2,Establish and Maintain Contact Information for Reporting Security Incidents
+CIS-D07,CIS,17.4,Establish and Maintain an Incident Response Process
+CIS-D08,CIS,15.1,Establish and Maintain an Inventory of Service Providers
+NIST-D01,NIST CSF,GV.PO-01,Policy for managing cybersecurity risks is established
+NIST-D01,NIST CSF,GV.PO-02,Policy for managing cybersecurity risks is reviewed and updated
+NIST-D01,NIST CSF,GV.RR-02,Roles and responsibilities are established and communicated
+NIST-D01,NIST CSF,PR.AT-01,Personnel are provided with awareness and training
+NIST-D02,NIST CSF,ID.AM-01,Inventories of hardware are maintained
+NIST-D02,NIST CSF,ID.AM-02,Inventories of software and services are maintained
+NIST-D03,NIST CSF,PR.AA-05,Access permissions are managed and enforced
+NIST-D04,NIST CSF,PR.DS-11,Backups of data are created and protected
+NIST-D05,NIST CSF,RS.MA-01,Incident response plan is executed
+NIST-D05,NIST CSF,RC.RP-01,Recovery portion of the incident response plan is executed
+NIST-D06,NIST CSF,GV.SC-01,Supply chain risk management program is established
