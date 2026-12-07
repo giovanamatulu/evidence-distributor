@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.msapp
+*.zip
+~$*.xlsx
+__pycache__/
+.venv/
+.vscode/
